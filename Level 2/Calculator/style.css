@@ -1,0 +1,117 @@
+:root {
+    --bg-color: #0f0c29;
+    --calc-bg: rgba(255, 255, 255, 0.05);
+    --btn-bg: rgba(255, 255, 255, 0.1);
+    --btn-hover: rgba(255, 255, 255, 0.2);
+    --accent-color: #ff007f;
+    --operator-color: #00d2ff;
+    --text-color: #ffffff;
+    --font-family: 'Roboto Mono', monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-family);
+}
+
+body {
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-color);
+}
+
+.calculator-container {
+    padding: 20px;
+}
+
+.calculator {
+    background: var(--calc-bg);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 25px 45px rgba(0,0,0,0.5);
+    border-radius: 20px;
+    padding: 20px;
+    width: 320px;
+}
+
+.display {
+    text-align: right;
+    margin-bottom: 20px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.history {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.5);
+    word-wrap: break-word;
+}
+
+.current {
+    font-size: 2rem;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    height: 60px;
+    border-radius: 12px;
+    border: none;
+    background: var(--btn-bg);
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn:hover {
+    background: var(--btn-hover);
+    transform: scale(1.05);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.btn.accent {
+    color: var(--accent-color);
+}
+
+.btn.operator {
+    color: var(--operator-color);
+}
+
+.btn.equals {
+    background: linear-gradient(45deg, #ff007f, #00d2ff);
+    grid-column: span 1;
+}
+
+.btn.double {
+    grid-column: span 1;
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        width: 100%;
+        max-width: 300px;
+    }
+}

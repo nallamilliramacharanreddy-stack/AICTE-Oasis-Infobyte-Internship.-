@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter | Modern & Accurate</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="converter-wrapper">
+        <div class="converter-card">
+            <h1>Temperature <span>Converter</span></h1>
+            <p>Convert units instantly between Celsius, Fahrenheit and Kelvin.</p>
+            <div class="input-grid">
+                <div class="input-field">
+                    <label for="celsius">Celsius</label>
+                    <input type="number" id="celsius" placeholder="°C" autocomplete="off">
+                </div>
+                <div class="input-field">
+                    <label for="fahrenheit">Fahrenheit</label>
+                    <input type="number" id="fahrenheit" placeholder="°F" autocomplete="off">
+                </div>
+                <div class="input-field">
+                    <label for="kelvin">Kelvin</label>
+                    <input type="number" id="kelvin" placeholder="K" autocomplete="off">
+                </div>
+            </div>
+            <button id="reset-btn" class="btn">Reset All Fields</button>
+            <div class="info-text">Values update automatically as you type.</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
